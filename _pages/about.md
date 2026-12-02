@@ -13,8 +13,8 @@ Education
 ======
 
 * **Ph.D. in Computer Science (2024-Present) at Hong Kong University of Science and Technology (HKUST)**
-  * PhD supervisor: Professor Junxian He
-  * HKUST NLP Group
+  * PhD supervisor: Professor Junxian He (Professor at HKUST NLP Group)
+  * HKUST NLP Group, led by Professor Junxian He, focuses on natural language processing research
 * **B.Eng. (2020-2024) at Shanghai Jiao Tong University (SJTU)**
   * Graduated from Shanghai Jiao Tong University (SJTU) in June 2024
   * Previously advised by Professor Junxian He during undergraduate studies at SJTU
